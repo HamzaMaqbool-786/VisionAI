@@ -96,9 +96,7 @@ Pretrained `.tflite` models are located in `assets/models/`. To add or swap a mo
 
 📱 Watch VisionAI running live, on-device:
 
-https://github.com/user-attachments/assets/PASTE-YOUR-VIDEO-LINK-HERE
-
-*(See setup note below on how to get this link)*
+https://github.com/user-attachments/assets/4fa47354-9ef6-495a-be99-ca7afd2f8146
 
 ---
 
